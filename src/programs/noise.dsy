@@ -1,0 +1,8 @@
+// Name<Strategy>(Amplitudes,Octave,origin_scaling, position_scaling)
+Noise {
+    cave<DoubleOctavePerlin>([1,1,0], -8, (1,1,1),(1,1,1));
+    erosion_med<DoubleOctavePerlin>([1,1,0,1,1],-9, (1,1,1),(1,1,1));
+    island<DoubleOctavePerlin>([1,0,0,0],-8, (1,1,1),(1,1,1));
+    temperature_med<DoubleOctavePerlin>([1.5,0,1,0,0,0],-11, (1,1,1),(1,1,1));
+    vegetation_med<DoubleOctavePerlin>([1,1,0,0,0,0],-9,(1,1,1),(1,1,1));
+}
