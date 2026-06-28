@@ -68,6 +68,8 @@ The compiler is invoked by the main function in the main.rs file.
 - parser.rs: Contains parsing functions. The parser is data-driven based on grammar.rs, so the parser does not change
   when grammar rules change.
 
+The repository is dependent on the 'tungsten-wg' crate. At the time of writing, this is a repository I manually have to read from disk, though it will be uploaded to crates.io in the future.
+
 ## Known bugs
 
 This compiler is not yet finished and there are some known issues:
